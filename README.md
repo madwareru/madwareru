@@ -14,7 +14,7 @@ I dream to learn OCaml and Haskell as well as all that crazy type systems stuff 
 | ![Kaitai][Kaitai-badge] | [orom-file-formats][orom-file-formats]     | Specification of binary formats used in a game [Rage Of Mages][rage-of-mages]        |
 | ![Rust][rust-lib]       | [rom-res-rs][rom-res-rs]                   | Loading .RES file of [Rage Of Mages][rage-of-mages] made for [OROM][OROM]            |
 | ![Rust][rust-lib]       | [rom-loaders-rs][rom-loaders-rs]           | Loading interal file formats of [Rage Of Mages][rage-of-mages] made for [OROM][OROM] |
-| ![Rust][rust-lib]       | [rom-media-rs][orom-file-formats]          | Rendering images, play sounds and generally move pictures in [OROM][OROM]            |
+| ![Rust][rust-lib]       | [rom-media-rs][rom-media-rs]          | Rendering images, play sounds and generally move pictures in [OROM][OROM]            |
 | ![Rust][rust-lib]       | [edu-json-parser][edu-json-parser]         | Self-educational yet full featured JSON parser written in Rust                       |
 | ![Rust][rust-lib]       | [simple-tiled-wfc][simple-tiled-wfc]       | A simple implementation of Wave Function Collapse algorithm                          |
 | ![Rust][rust-lib]       | [ply-generator][ply-generator]             | RTS-style Terrain generator. Uses [simple-tiled-wfc][simple-tiled-wfc]               |
