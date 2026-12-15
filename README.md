@@ -14,6 +14,7 @@ My name is Vitaly
 
 You can find me at [Mastodon](https://mastodon.gamedev.place/@madware), [Twitter](https://twitter.com/madware_ru), or at [Gamedev.ru](https://gamedev.ru/users/?id=41788). There is also a [blog on telegram in russian](https://t.me/obscure_computer_science).
 
+[intellij-ron-remix]: https://github.com/madwareru/intellij-ron-remix
 [retro-blit]: https://github.com/madwareru/retro-blit
 [ron]: https://github.com/ron-rs/ron
 [orom-file-formats]: https://github.com/madwareru/orom-file-formats
