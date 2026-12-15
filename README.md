@@ -10,7 +10,6 @@ My name is Vitaly
 | ![Rust][rust-lib]       | [rom-loaders-rs][rom-loaders-rs]           | Loading interal file formats of Rage of Mages                                        |
 | ![Rust][rust-lib]       | [rom-media-rs][rom-media-rs]               | Rendering images, play sounds and generally move pictures in Rage of Mages           |
 | ![Rust][rust-lib]       | [retro-blit][retro-blit]                   | Retro style game library                                                             |
-| ![Rust][rust-lib]       | [simple-tiled-wfc][simple-tiled-wfc]       | A simple implementation of Wave Function Collapse algorithm                          |
 | ![F#][fsharp-lib]       | [mini-caml-fsharp][mini-caml-fsharp]       | An educational implementation of a Functional programming language of ML family      |
 
 You can find me at [Mastodon](https://mastodon.gamedev.place/@madware), [Twitter](https://twitter.com/madware_ru), or at [Gamedev.ru](https://gamedev.ru/users/?id=41788). There is also a [blog on telegram in russian](https://t.me/obscure_computer_science).
@@ -18,12 +17,10 @@ You can find me at [Mastodon](https://mastodon.gamedev.place/@madware), [Twitter
 [retro-blit]: https://github.com/madwareru/retro-blit
 [ron]: https://github.com/ron-rs/ron
 [orom-file-formats]: https://github.com/madwareru/orom-file-formats
-[rage-of-mages]: https://www.gog.com/game/rage_of_mages
 [rom-res-rs]: https://github.com/madwareru/rom-res-rs
 [rom-loaders-rs]: https://github.com/madwareru/rom-loaders-rs
 [rom-media-rs]: https://github.com/madwareru/rom-media-rs
 [mini-caml-fsharp]: https://github.com/madwareru/MiniCamlFSharp
-[ply-generator]: https://github.com/madwareru/ply-generator
 [fsharp-lib]: https://img.shields.io/badge/FSharp-library-grey?logo=fsharp&labelColor=202020
 [rust-lib]: https://img.shields.io/badge/Rust-library-grey?logo=rust&labelColor=202020
 [intellij-idea]: https://img.shields.io/badge/Intellij_IDEA-plugin-grey?logo=intellij-idea&labelColor=202020
